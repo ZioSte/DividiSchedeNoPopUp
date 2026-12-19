@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
-  "name": "Il Tuo Plugin",
-  "version": "1.0",
+  "name": "Dividi schede per dominio",
+  "version": "1.1",
   "background": {
     "service_worker": "background.js"
   },
   "permissions": [
     "tabs",
-    "activeTab"
+    "tabGroups"
   ],
   "action": {
     "default_icon": {
@@ -15,6 +15,6 @@
       "48": "icon48.png",
       "128": "icon128.png"
     },
-    "default_title": "Clicca per spostare le schede"
+    "default_title": "Dividi e raggruppa le schede per dominio"
   }
 }
